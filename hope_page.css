@@ -1,0 +1,82 @@
+body {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.TOP{
+    border-radius: 1000px;
+    background-color: navy;
+}
+
+.logo{
+    font-size: large;
+    padding: 10px;
+    width: 80px;
+    font-family: cursive;
+    border: 2px solid black;
+    border-radius: 100px;
+    justify-content: left;
+    background-color: white;
+}
+
+.Contact{
+    border: 2px solid black;
+    font-size: medium;
+    padding: 10px;
+    width: 5%;
+    border-radius: 100px;
+    justify-content: right;
+    background-color: white;
+
+}
+
+.div {
+    display: flex;
+    border: 2px solid black;
+    padding-bottom: px;
+    flex-direction: column;
+    width: 180px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    align-items: center;
+}
+.parent {
+    margin: 10px;
+    margin-bottom: 80px;
+    display: flex;
+    flex-direction: row;
+    border: 2px solid rgb(6, 255, 159);
+    gap: 35px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.parent1 {
+    margin: 10px;
+    margin-bottom: 80px;
+    display: flex;
+    flex-direction: row;
+    border: 2px solid rgb(7, 10, 218);
+    gap: 35px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.grandparent {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
