@@ -6,7 +6,6 @@
 .TOP{
     display: flex;
     border-radius: 1000px;
-    background-color: navy;
     height: 70px;
     padding-top: 10px;
     padding-bottom: 10px;
@@ -43,7 +42,7 @@
     border: 2px solid black;
     font-size: medium;
     padding: 10px;
-    width: 110px;
+    width: 10px;
     border-radius: 100px;
     background-color: white;
     height: 50px;
@@ -57,6 +56,11 @@
 .ad{
     flex-wrap: wrap;
     height: auto;
-    width: 1500px;
+    width: 100%;
     background-color: blue;
+}
+
+.cart{
+    width: 50px;
+    height: auto;
 }
