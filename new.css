@@ -67,3 +67,8 @@
     text-align: center;
     margin-top: 10px;
 }
+
+.but{
+    border: none;
+    background-color: white;
+}
